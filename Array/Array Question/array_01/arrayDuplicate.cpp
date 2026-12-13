@@ -39,6 +39,7 @@ int main() {
     unordered_set<int> s;
     bool found = false;
 
+    
     for (int i = 0; i < n; i++) {
         if (s.count(arr[i])) {
             cout << "Duplicate found: " << arr[i];
