@@ -7,5 +7,6 @@ int main(){
     cout<<sizeof(arr[2])<<endl;
     cout<<sizeof(arr[4])<<endl;
     cout<<sizeof(arr[3])<<endl;
+    
     return 0;
 }
