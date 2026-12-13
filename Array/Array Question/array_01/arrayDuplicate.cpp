@@ -32,14 +32,16 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+
 int main() {
+    
     int arr[] = {1, 2, 3, 4, 5, 3};
     int n = sizeof(arr) / sizeof(arr[0]);
 
     unordered_set<int> s;
     bool found = false;
 
-    
+
     for (int i = 0; i < n; i++) {
         if (s.count(arr[i])) {
             cout << "Duplicate found: " << arr[i];
