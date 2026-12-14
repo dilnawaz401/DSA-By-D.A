@@ -36,3 +36,43 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+
+// 2nd code
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string s = "programming";
+    string ans = "";
+
+    for (int i = 0; i < s.length(); i++) {
+        bool duplicate = false;
+
+        for (int j = 0; j < ans.length(); j++) {
+            if (s[i] == ans[j]) {
+                duplicate = true;
+                break;
+            }
+        }
+
+        if (duplicate == false) {
+            ans = ans + s[i];
+        }
+    }
+
+    cout << ans;
+
+    return 0;
+}
+
+
+
