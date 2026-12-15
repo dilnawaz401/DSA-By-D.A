@@ -1,20 +1,25 @@
+
 #include <iostream>
 using namespace std;
-int main (){
-    string  str;
-    cout<< "enter the sttring ";
-    getline(cin,str);
-    string  ch;
-    cout<< "enter the sttring ";
-    cin>>ch;
+
+int main() {
+    string str;
+    cout << "Enter the string: ";
+    getline(cin, str);
+
+    char ch;
+    cout << "Enter the character: ";
+    cin >> ch;
+
     int count = 0;
-    for (int i =0;i < str.length();i++){
-        if (str[i]==){
+
+    for (int i = 0; i < str.length(); i++) {
+        if (str[i] == ch) {
             count++;
         }
-
-    
     }
-    return count;
 
+    cout << "Frequency: " << count;
+
+    return 0;
 }
