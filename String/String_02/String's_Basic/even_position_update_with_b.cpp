@@ -5,7 +5,7 @@ int main (){
    
     for (int i =0;i < str.length();i++){
         if(i%2==0){
-            str[i]=='b';
+            str[i]='b';
             
         }
 
@@ -13,4 +13,4 @@ int main (){
     cout<<str;
     return 0;
 
-}
+};
